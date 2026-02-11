@@ -1,0 +1,6 @@
+@BackendGuru.QueueSystems.RabbitMQ.Api_HostAddress = http://localhost:5057
+
+POST {{BackendGuru.QueueSystems.RabbitMQ.Api_HostAddress}}/api/users
+Accept: application/json
+
+###

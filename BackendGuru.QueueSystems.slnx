@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BackendGuru.QueueSystems.RabbitMQ.Api/BackendGuru.QueueSystems.RabbitMQ.Api.csproj" />
+  <Project Path="Bus.Shared/Bus.Shared.csproj" />
+</Solution>
